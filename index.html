@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Periódico</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+    <h1>📰 Mi Periódico</h1>
+    <p>Noticias al instante</p>
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<nav>
+    <a onclick="cargarNoticias('todas')">Inicio</a>
+    <a onclick="cargarNoticias('politica')">Política</a>
+    <a onclick="cargarNoticias('deportes')">Deportes</a>
+    <a onclick="cargarNoticias('tecnologia')">Tecnología</a>
+</nav>
+
+<div class="container">
+    <div class="main" id="contenedor-noticias">
+        <!-- Noticias se insertan aquí -->
+    </div>
+
+    <div class="sidebar">
+        <h3>🕒 Últimas noticias</h3>
+        <ul id="ultimas"></ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Mi Periódico</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
